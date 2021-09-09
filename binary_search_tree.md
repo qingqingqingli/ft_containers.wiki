@@ -17,4 +17,4 @@
 - `Height` of node: the number of links between a node and the furthest leaf.
 - `Depth` of node: the number of links between a node and the root.
 
-[![tree](https://github.com/qingqingqingli/readme_images/blob/master/codam_logo_1.png)](https://github.com/qingqingqingli/ft_services)
+[![tree.png](https://github.com/qingqingqingli/ft_containers/wiki/images/tree.png)](https://github.com/qingqingqingli/ft_containers/wiki/binary_search_tree)
