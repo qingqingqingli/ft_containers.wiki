@@ -18,3 +18,21 @@
 - `Depth` of node: the number of links between a node and the root.
 
 [![tree.png](https://github.com/qingqingqingli/ft_containers/wiki/images/tree.png)](https://github.com/qingqingqingli/ft_containers/wiki/binary_search_tree)
+
+### Motivation
+
+- The logarithmic time for search, insertion and deletion is all `O(log(n))`.
+
+### Recursion
+- Think of each node in a tree as a separate standalone tree.
+
+### Difference between BT and BST
+- `Binary tree` is a tree whose element have at most 2 children
+- `Binary search tree` is a node-based tree which has the following characteristics:
+	- Left child of a node contains node with keys lesser than the node's key
+	- Right child of a node contains node with keys greater than the node's key
+	- The left and right subtree each must also be a binary search tree.
+	- There must be no duplicate nodes.
+
+### Resources
+- [Difference between Binary Tree and Binary Search Tree](https://www.geeksforgeeks.org/difference-between-binary-tree-and-binary-search-tree/)
